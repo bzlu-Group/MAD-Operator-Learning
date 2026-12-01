@@ -45,6 +45,24 @@ arbitrary model files or executable research code safe. Keep the runtime
 updated, avoid unknown checkpoints, and run reproduction in an isolated
 environment without sensitive files or credentials.
 
+## Dependency maintenance
+
+The default branch is the maintained installation, while published tags and
+the Zenodo archive preserve the corresponding paper release. Dependency
+updates must not rewrite historical training protocols or result records.
+Dependabot checks the root pip manifests weekly and proposes pull requests;
+this configuration does not enable automatic merging. Review compatibility
+and run the checkpoint-loading and public reproduction tests before merging
+an update. Historical training has not been rerun merely by updating a
+dependency declaration.
+
+When an alert disagrees with a current manifest, compare the dependency
+graph's checked commit and detected version with the default branch. A stale
+graph is not evidence that a fix was scanned. Confirm that the graph has
+refreshed and review the remaining alerts; do not disable alerts or dismiss
+them simply because the manifest was edited. If the graph remains stale,
+retain the commit and manifest evidence for GitHub Support.
+
 ## Reporting
 
 Do not publish credentials or exploit payloads in an issue. Report an
