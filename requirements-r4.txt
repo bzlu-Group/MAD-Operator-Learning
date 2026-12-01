@@ -1,5 +1,6 @@
-# Supported public R4 runtime (Python >=3.11); see SECURITY.md.
-# The recorded paper experiments used an older runtime, documented separately.
+# Supported public runtime for new installations (Python >=3.11).
+# Install in an isolated environment; checkpoint trust rules are in SECURITY.md.
+# Historical experiment versions remain recorded in reproducibility/r4/protocols.json.
 numpy==1.26.3
 scipy==1.13.1
 torch==2.15.0
