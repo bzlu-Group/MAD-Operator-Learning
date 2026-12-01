@@ -2,7 +2,7 @@
 # Install in an isolated environment; checkpoint trust rules are in SECURITY.md.
 # Historical experiment versions remain recorded in reproducibility/r4/protocols.json.
 numpy==1.26.3
-scipy==1.13.1
+scipy==1.18.1
 torch==2.15.0
 matplotlib==3.9.4
 threadpoolctl
